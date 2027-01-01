@@ -21,4 +21,4 @@ serde_json = "1"
 crossbeam-deque = "0.8"
 
 [target.'cfg(all(target_os = "linux", target_env = "musl"))'.dependencies]
-mimalloc = "0.1"
+mimalloc = "3.7"
